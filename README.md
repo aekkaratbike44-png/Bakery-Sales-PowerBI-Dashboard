@@ -8,8 +8,6 @@ An interactive business intelligence dashboard analyzing 19,321 bakery sales tra
 
 ![Bakery Sales Dashboard Preview](dashboard_preview.png)
 
-*(Upload your full-screen dashboard screenshot named `dashboard_preview.png` to this repository to display the preview above.)*
-
 ---
 
 ## Project Objectives
